@@ -45,6 +45,7 @@ will be.
   screen within seconds.
 - **Make video** renders the final file with a progress bar, and it goes back on the card it belongs to.
 - **Watch and edit from the card.** Open a video from its card and the whole editor is right there, with the finished video ready to play, so you can approve it or change it without leaving the card.
+- **Open any video you already have.** Tap + Open, search your files, tap a video: it comes into Video Studio with its words read for you, ready to edit. Videos already in the studio say so and open straight away.
 
 **▌ Storyboards: plan the video before anything is animated**
 - A storyboard opens right on the card: every scene is a **live tile** drawn from a reusable cartoon kit (the owner,
