@@ -66,7 +66,8 @@ will be.
   key. A **Moves** shelf (wave, nod, point, slide in, pop, fade) writes the motion for you; you can still drag the keys.
 - **Your own pictures** join the kit: add a PNG or SVG from your phone or computer, give it a name and the point it
   swings from, and it moves and animates like every other piece.
-- **Make the video** turns the board into a finished video in the right folder and on its card.
+- **Make the video** turns the board into a finished video in the right folder and on its card. A board that holds
+  more than one sample gives one video per sample, each named after it, so nothing has to be cut apart afterwards.
 - **Use in a reel** renders the pieces alone on a see-through background, so a cartoon can act over your talking-head
   video the same way the step pictures float over you. Pick one scene or the whole board.
 

@@ -4,6 +4,7 @@ Newest first. Plain English.
 
 ## Unreleased
 
+- **Video Studio: one video per sample.** Make the video now exports each group of scenes on a storyboard as its own video, named after the group, instead of one long file.
 - **Video Studio: animate it yourself and use it in a reel.** An Animate strip and a Moves shelf in the scene editor, your own pictures as pieces, and two new buttons: Make the video (the board as a finished video on its card) and Use in a reel (the pieces alone on a see-through background, a clip that acts over a talking-head video). One Light screenshot, sample data only.
 - **Logo Lab joins The Studio.** A design studio for logos, posts, flyers and cards inside Odoo, with templates in your brand, layers, Draw & fix, Split into layers, Generate and PNG, JPG, SVG or layered PSD downloads. Its own page, a Light and Dark example and a phone shot, sample data only.
 - **Video Studio: storyboards.** Plan a video as live scene tiles drawn from a cartoon kit: drag to reorder, edit a scene yourself or ask the team, Play it all as a rough animatic, and Approve the board the team animates from. Two Light screenshots, sample data only.
