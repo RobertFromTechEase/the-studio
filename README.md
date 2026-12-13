@@ -51,7 +51,7 @@ The look your audience knows (a keyword line up top, word-by-word captions with 
 numbered list, your phone number at the end) is editable right on the video. Tap any text to select it, drag it
 into place, fix a caption word, change a keyword line or its timing, and pick the font, style, colour and size of
 each layer. Tall or wide. Turn your voice up or down. Every change is a version you can go back to; the team can
-make changes too, and they show up on your screen within seconds. One button makes the final video. + Open brings in any video you already have.
+make changes too, and they show up on your screen within seconds. One button makes the final video. + Open brings in any video you already have. Storyboards live here too: plan a cartoon video as scene tiles, animate the pieces yourself or ask the team, give it a voice, and make one video per sample.
 
 ![Video Studio: the editor with the live preview, Light and Dark](assets/video-studio/editor-side-by-side.png)
 

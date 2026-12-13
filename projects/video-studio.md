@@ -63,15 +63,36 @@ will be.
 
 **▌ Animate it yourself, then use it in a real video**
 - Open a scene and an **Animate** strip sits under the picture: slide to a second, move or turn a piece, and that is a
-  key. A **Moves** shelf (wave, nod, point, slide in, pop, fade) writes the motion for you; you can still drag the keys.
+  key. A **Moves** shelf (wave, nod, point, think, worry, cheer, slide in, pop, fade) writes the motion for you; you can
+  still drag the keys.
+- Stop on a key and choose how the piece **gets there**: Soft (eases in and out, like a hand moving it), Straight (one
+  speed, for shakes and waves) or Pop (rushes in and settles). Soft is the default, so a board you made earlier plays
+  exactly as before.
+
+![The Animate strip: keys on the scrubber, the Moves shelf and the Gets here choice](../assets/video-studio/storyboard-animate-light.png)
+
+- **The whole family can act.** Mom, Dad, the teen and the grandparents take every pose the owner does, plus Thinking,
+  Worried, Cheer and Hands on hips, each with its own mood, and their poses can change over time like any other key.
+
+![A family piece in the scene editor: Who, Pose and Mood](../assets/video-studio/storyboard-poses-light.png)
+
 - **Your own pictures** join the kit: add a PNG or SVG from your phone or computer, give it a name and the point it
   swings from, and it moves and animates like every other piece.
 - **Make the video** turns the board into a finished video in the right folder and on its card. A board that holds
   more than one sample gives one video per sample, each named after it, so nothing has to be cut apart afterwards.
+- **Give it a voice.** Pick a recording from your files on the Storyboard tab and each finished video gets its own
+  stretch of it, lined up with its scenes. Change or clear it any time; the board itself is untouched, so your
+  approval stays.
 - **Use in a reel** renders the pieces alone on a see-through background, so a cartoon can act over your talking-head
   video the same way the step pictures float over you. Pick one scene or the whole board.
 
 ![Make the video and Use in a reel, next to Play it all and Approve](../assets/video-studio/storyboard-reel-light.png)
+
+![The Storyboard tab: Play it all, Approve, Make the video, Use in a reel and the Voice line](../assets/video-studio/storyboard-voice-light.png)
+
+- **Storyboards live in Video Studio with your videos.** The home screen has a Storyboards chip; a board shows a
+  thumbnail of its first scene, its length and a Storyboard mark, and while a video is being made from it the board
+  shows a progress bar. Tap it and the storyboard opens for edits.
 
 **▌ Phone and desktop**
 - One-handed on a phone. On a computer, the preview sits in the middle, words, style, versions and the team chat at
