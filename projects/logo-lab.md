@@ -14,7 +14,7 @@
 
 # TheStudio
 
-**TheStudio is our creative studio, starting with design, inside Odoo for logos, social posts, flyers and business cards.** If you have used a
+**TheStudio is our creative studio inside Odoo: logos, social posts, flyers and business cards, and now videos and storyboards too.** If you have used a
 popular online design tool, you already know your way around: pick a size, add things from the buttons down the
 left, and download the finished file. Your brand colors, fonts and logo are already loaded, and it is free to use,
 with no extra account.
@@ -54,7 +54,7 @@ with no extra account.
 ![Draw & fix](../assets/logo-lab/draw-light.png)
 
 **▌ Generate**
-- Describe what you want and Logo Lab draws it: a picture, clip art, lettering, a texture, or a new piece that
+- Describe what you want and TheStudio draws it: a picture, clip art, lettering, a texture, or a new piece that
   matches the style of your page.
 - Add it as one picture, or already split into layers.
 
@@ -62,20 +62,36 @@ with no extra account.
 - PNG (with a see-through background), JPG, SVG for sharp printing at any size, or PSD with every layer kept.
 - Pick the size; it saves with your design's name.
 
+**▌ Videos, in the same studio**
+- Video Studio now lives inside TheStudio, with the same buttons down the left as a design.
+- **Media**, **Videos** and **Audio**: search free photos, short clips, music and sounds from several free libraries
+  at once, each with its credit line and license kept for you.
+- **Text** adds a big keyword line, the next item in a list, or a phone number that stays on to the end.
+- **Scenes** lists everything that appears in the video, in order; tap one to jump there.
+- **Voice** sets how loud your voice plays, and the finished video uses the same level.
+
+**▌ Storyboards you can build from your own past work**
+- Start a **blank board** or a **blank scene** from scratch.
+- **My Assets** is a shelf of every scene, animation, graphic and text box from your past boards and videos. Tap one
+  and a copy lands on your board, ready for new words; the original never changes.
+- Every change is kept, so you can always step back to an earlier copy.
+
 ---
 
 ## On a phone
 
-The top bar turns to icons, the panels slide up from the bottom, and the page shrinks to fit above them.
+It works the way the popular design apps do: the tools sit in a bar along the bottom of the screen, and each one
+opens a drawer that slides up above it. Drag the drawer taller, shorter or closed with one thumb. The design editor
+and the video editor work the same way.
 
-![Logo Lab on a phone](../assets/logo-lab/phone-light.png)
+![TheStudio on a phone](../assets/logo-lab/phone-light.png)
 
 ---
 
 ## Works with
 
 - **Odoo:** your designs live in Odoo next to everything else; it saves by itself as you work.
-- **The Grid's AI team:** the team keeps a plain-English field guide for every button, and a note on the Logo Lab
+- **The Grid's AI team:** the team keeps a plain-English field guide for every button, and a note on the TheStudio
   card reaches the developer.
 
 <sub>Screenshots use sample data.</sub>
