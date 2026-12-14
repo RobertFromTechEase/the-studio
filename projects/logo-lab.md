@@ -1,4 +1,4 @@
-> Showcase page for **Logo Lab**, one of the programs in [The Studio](../README.md). The program itself is private.
+> Showcase page for **TheStudio** (it was called Logo Lab), one of the programs in [The Studio](../README.md). The program itself is private.
 
 ```
 ╔══════════════════════════════════════════════════════════════════════════════╗
@@ -12,16 +12,16 @@
  > STUDIO.BOOT   page [BLANK]   brand [LOADED]   layers [READY]_
 ```
 
-# Logo Lab
+# TheStudio
 
-**Logo Lab is a design studio inside Odoo for logos, social posts, flyers and business cards.** If you have used a
+**TheStudio is our creative studio, starting with design, inside Odoo for logos, social posts, flyers and business cards.** If you have used a
 popular online design tool, you already know your way around: pick a size, add things from the buttons down the
 left, and download the finished file. Your brand colors, fonts and logo are already loaded, and it is free to use,
 with no extra account.
 
 `desktop and phone` · Light and Dark · free
 
-![The Logo Lab editor with a template on the page, Light and Dark](../assets/logo-lab/editor-side-by-side.png)
+![The TheStudio editor with a template on the page, Light and Dark](../assets/logo-lab/editor-side-by-side.png)
 
 ---
 
@@ -35,7 +35,7 @@ with no extra account.
 
 **▌ Everything you need on the left**
 - **Text** with hundreds of free fonts, your brand fonts first.
-- **Photos** and **Elements**: search free photos and clip art, and Logo Lab keeps the credits for you.
+- **Photos** and **Elements**: search free photos and clip art, and TheStudio keeps the credits for you.
 - **Brand**: your logo and colors, one click away.
 - **Uploads**: drag your own pictures, SVGs or layered Photoshop files onto the page.
 

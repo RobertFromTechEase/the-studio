@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- Logo Lab is now called TheStudio, our creative studio. Its page says so; video and storyboards join it next.
 
 - **Video Studio: the Storyboard Editor, complete.** Storyboards on the Video Studio home screen with a thumbnail and a progress bar, a Gets here choice on every key (Soft, Straight, Pop), poses and Moves for the whole family, and a voice track laid on each finished video. Three Light screenshots, sample data only.
 - **Video Studio: one video per sample.** Make the video now exports each group of scenes on a storyboard as its own video, named after the group, instead of one long file.
