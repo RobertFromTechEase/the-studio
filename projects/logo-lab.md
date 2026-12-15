@@ -27,15 +27,33 @@ with no extra account.
 
 ## What you get
 
+**▌ One Home for everything**
+- Open TheStudio and you land on "What will you design today?": one row of tiles for everything it can make, from an
+  Instagram post or a YouTube thumbnail to a logo, a flyer, a video or a storyboard, with chips to narrow it down.
+- **Continue designing** shows your latest designs, videos and storyboards side by side; tap one and it opens where
+  it belongs.
+- **Start from a template**: pick the platform, tap a ready-made post (tips, quotes, sales, news, events, reviews,
+  holidays and more) and it opens at the right size, already in the brand's colors and fonts.
+
+**▌ Brand kits that become brand guides**
+- One kit per business: logos, named colors, fonts, slogans, how they sound, do's and don'ts, icons and pictures.
+- Pick whose brand a design is for and the templates, text styles and colors follow that brand.
+- **Export brand guide** turns a kit into a polished guide in that business's own look, as a PDF and a web page,
+  ready to hand to a client. Anything still unconfirmed stays in a separate internal draft, never in the client copy.
+
 **▌ Start in seconds**
 - Pick a size: logo, Instagram or Facebook post, story, YouTube thumbnail, business card, flyer, Facebook cover, or
   your own.
-- **Templates** fill the page in your brand colors and fonts in one click, sized to fit whatever page you picked.
+- **Templates** fill the page in your brand colors and fonts in one click; the ones made for your page shape come
+  first. Gray photo frames take your picture with one tap.
 - Tell it what the design is about and the photo, clip art and picture-maker panels suggest things that match.
 
 **▌ Everything you need on the left**
-- **Text** with hundreds of free fonts, your brand fonts first.
-- **Photos** and **Elements**: search free photos and clip art, and TheStudio keeps the credits for you.
+- **Text** with hundreds of free fonts, your brand's own text styles first, and about 60 **font combinations** to
+  browse by mood or search by word.
+- **Elements** in categories: shapes, lines, photo frames, photo grids, charts you type your own numbers into,
+  icons and stickers, and 3D shapes, all in your brand colors.
+- **Photos**: search free photos, and TheStudio keeps the credits for you.
 - **Brand**: your logo and colors, one click away.
 - **Uploads**: drag your own pictures, SVGs or layered Photoshop files onto the page.
 
@@ -64,6 +82,10 @@ with no extra account.
 
 **▌ Videos, in the same studio**
 - Video Studio now lives inside TheStudio, with the same buttons down the left as a design.
+- **Blank video**: start a video from nothing at Reel, Square or Wide size, on a background color you pick, then
+  cover it with photos, clips, music and words. No talking needed.
+- A timeline with the seconds marked: tap to jump, drag the ends of a piece to change when it shows, or drag the
+  whole piece to move it.
 - **Media**, **Videos** and **Audio**: search free photos, short clips, music and sounds from several free libraries
   at once, each with its credit line and license kept for you.
 - **Text** adds a big keyword line, the next item in a list, or a phone number that stays on to the end.
