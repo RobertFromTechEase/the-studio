@@ -35,11 +35,17 @@ with no extra account.
 - **Start from a template**: pick the platform, tap a ready-made post (tips, quotes, sales, news, events, reviews,
   holidays and more) and it opens at the right size, already in the brand's colors and fonts.
 
+![TheStudio Home: what will you design today, the create row and Continue designing](../assets/logo-lab/home-light.png)
+
+![Start from a template, Instagram post picked](../assets/logo-lab/templates-light.png)
+
 **▌ Brand kits that become brand guides**
 - One kit per business: logos, named colors, fonts, slogans, how they sound, do's and don'ts, icons and pictures.
 - Pick whose brand a design is for and the templates, text styles and colors follow that brand.
 - **Export brand guide** turns a kit into a polished guide in that business's own look, as a PDF and a web page,
   ready to hand to a client. Anything still unconfirmed stays in a separate internal draft, never in the client copy.
+
+![A sample brand kit](../assets/logo-lab/brand-kits-light.png)
 
 **▌ Start in seconds**
 - Pick a size: logo, Instagram or Facebook post, story, YouTube thumbnail, business card, flyer, Facebook cover, or
@@ -98,6 +104,8 @@ with no extra account.
   free library being online.
 
 ![A photo, a clip and a song placed on the timeline](../assets/logo-lab/video-placed-light.png)
+
+![Start a blank video: pick the size, background and length](../assets/logo-lab/blank-video-light.png)
 
 **▌ Storyboards you can build from your own past work**
 - Start a **blank board** or a **blank scene** from scratch.

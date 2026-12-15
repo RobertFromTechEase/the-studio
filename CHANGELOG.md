@@ -4,6 +4,7 @@ Newest first. Plain English.
 
 ## Unreleased
 
+- TheStudio: four new Light pictures from sample data (Sample Tech, made up): Home, Start from a template, a brand kit, and the Blank video chooser.
 - **TheStudio: the finished suite.** One Home that makes anything, social templates for every platform, brand kits that export as client-ready brand guides, font combinations, Elements in categories (frames, grids, charts, stickers, 3D) and blank videos from scratch with a better timeline. Words now; sample-data screenshots follow.
 - TheStudio: place photos, clips and songs into a video from the timeline, with a new picture of the Placed row and one of the video editor on a phone.
 - **TheStudio: videos and storyboards join the design studio.** Video Studio inside TheStudio with free photos, clips, music and sounds down the left; a My Assets shelf on storyboards to reuse past scenes, graphics and words; blank boards and scenes; a Canva-style bottom bar and sliding drawer on phones. Words only for now; sample-data screenshots follow.
