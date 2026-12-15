@@ -3,6 +3,8 @@
 Newest first. Plain English.
 
 ## Unreleased
+
+- TheStudio: place photos, clips and songs into a video from the timeline, with a new picture of the Placed row and one of the video editor on a phone.
 - **TheStudio: videos and storyboards join the design studio.** Video Studio inside TheStudio with free photos, clips, music and sounds down the left; a My Assets shelf on storyboards to reuse past scenes, graphics and words; blank boards and scenes; a Canva-style bottom bar and sliding drawer on phones. Words only for now; sample-data screenshots follow.
 - Logo Lab is now called TheStudio, our creative studio. Its page says so; video and storyboards join it next.
 

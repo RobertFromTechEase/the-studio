@@ -69,6 +69,13 @@ with no extra account.
 - **Text** adds a big keyword line, the next item in a list, or a phone number that stays on to the end.
 - **Scenes** lists everything that appears in the video, in order; tap one to jump there.
 - **Voice** sets how loud your voice plays, and the finished video uses the same level.
+- **Place it in the video**: tap a photo or clip, choose full screen, top half or a corner, and it lands at the
+  red line. A song plays softly under your voice from there to the end.
+- A **Placed** row on the timeline shows each piece: drag its ends to change when it shows, or tap x to take it off.
+- The credit lines are gathered for you, ready to paste into the post, and the finished video never depends on the
+  free library being online.
+
+![A photo, a clip and a song placed on the timeline](../assets/logo-lab/video-placed-light.png)
 
 **▌ Storyboards you can build from your own past work**
 - Start a **blank board** or a **blank scene** from scratch.
@@ -85,6 +92,8 @@ opens a drawer that slides up above it. Drag the drawer taller, shorter or close
 and the video editor work the same way.
 
 ![TheStudio on a phone](../assets/logo-lab/phone-light.png)
+
+![The video editor on a phone, tools along the bottom](../assets/logo-lab/video-phone-light.png)
 
 ---
 
