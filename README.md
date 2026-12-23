@@ -99,6 +99,9 @@ useful alone, and better together.**
 - **Light and Dark.** Teleprompter and Routines follow your theme; the Video Studio editor is a dark studio in both, and TheStudio keeps its bright design-studio look in both.
 - **Nothing is lost.** Takes, video versions and routine changes are all kept, and any of them can be brought back.
 - **Humans stay in charge.** The team drafts; you approve. Nothing is published or sent without your yes.
+- **An icon on every tab.** Every row of tabs in the Studio and the Grid carries a picture in front of each tab name
+  (💬 Chat, 🏃 Run, 📜 History in the Routine Map; 📝 Description and 🧩 Sub-tasks on a card), so the eye finds a tab
+  before it reads it. One map, shared by every program.
 
 ---
 

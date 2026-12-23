@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- **An icon on every tab, suite wide.** Every row of tabs the Studio shares with Odoo (form pages, app menu rows) carries a picture in front of each name, from one map in IO Tower.
 
 - TheStudio: four new Light pictures from sample data (Sample Tech, made up): Home, Start from a template, a brand kit, and the Blank video chooser.
 - **TheStudio: the finished suite.** One Home that makes anything, social templates for every platform, brand kits that export as client-ready brand guides, font combinations, Elements in categories (frames, grids, charts, stickers, 3D) and blank videos from scratch with a better timeline. Words now; sample-data screenshots follow.
