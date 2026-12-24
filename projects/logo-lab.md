@@ -81,6 +81,7 @@ with no extra account.
 - Describe what you want and TheStudio draws it: a picture, clip art, lettering, a texture, or a new piece that
   matches the style of your page.
 - Add it as one picture, or already split into layers.
+- Pick which picture maker draws for you in TheStudio's Settings: the free one, a paid service, or a model running on your own computer, with a Test it button.
 
 **▌ Download what you need**
 - PNG (with a see-through background), JPG, SVG for sharp printing at any size, or PSD with every layer kept.
