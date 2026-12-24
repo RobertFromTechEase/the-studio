@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- **Tell the team about the video you want.** Under Voice Studio's Turn it into a video buttons, a text box takes your brief: animated or plain, tall or wide, the mood, anything else. Words-only is applied at once; the rest reaches the team with the request.
 - **Voice Studio and Voice Lab join the Studio.** A script becomes a voice-over in a stock, designed or cloned voice; fix a wrong word by typing it; trim, cut, fade, undo and redo; export into the card or onto a Video Studio storyboard. The Voice Lab clones a voice only after the speaker hears and gives plain-English consent. New page `projects/voice-studio.md` with two screenshots.
 - **An icon on every tab, suite wide.** Every row of tabs the Studio shares with Odoo (form pages, app menu rows) carries a picture in front of each name, from one map in IO Tower.
 

@@ -46,9 +46,15 @@ single mp3 straight into the card's folder, or straight onto a storyboard in Vid
 - Or turn it into a video: one tap makes an animated storyboard in Video Studio, one scene per line with your voice-over
   as the sound track, open for your edits; another tap makes the finished mp4 right away. A voice-over you already
   have a board for lays on as its voice track.
+- Say what you want first: a text box under those buttons takes your brief, in your own words. An animated short or a
+  plain one with just the words, tall for phones or wide for YouTube, the mood, where it goes. "Words only" is applied
+  the moment you tap, and the whole brief goes with the request, so the team finishes the board to your words and
+  answers you on the storyboard.
 - While anything is being made you see what is happening: the words, a clock, the place in line and a moving bar.
 
 ![Voice Studio: the Export tab with Download and the two Video Studio buttons](../assets/voice-studio/export-video-light.png)
+
+![Voice Studio: tell the team about the video you want before you tap](../assets/voice-studio/video-brief-light.png)
 
 **▌ Voice Lab: the voices themselves**
 - A library of stock voices, a test bench to hear any of them say your words, and a designer that makes a new voice
