@@ -42,7 +42,13 @@ single mp3 straight into the card's folder, or straight onto a storyboard in Vid
 
 **▌ One export, two places**
 - Export writes one mp3 of the chosen takes with the pauses, named clearly, into the card's own folder.
-- Or send it to Video Studio as a storyboard's voice track: the next time that video is made, the voice is in it.
+- Download the mp3, or any single take, straight to your phone or PC.
+- Or turn it into a video: one tap makes an animated storyboard in Video Studio, one scene per line with your voice-over
+  as the sound track, open for your edits; another tap makes the finished mp4 right away. A voice-over you already
+  have a board for lays on as its voice track.
+- While anything is being made you see what is happening: the words, a clock, the place in line and a moving bar.
+
+![Voice Studio: the Export tab with Download and the two Video Studio buttons](../assets/voice-studio/export-video-light.png)
 
 **▌ Voice Lab: the voices themselves**
 - A library of stock voices, a test bench to hear any of them say your words, and a designer that makes a new voice

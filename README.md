@@ -34,7 +34,7 @@ Everything here is built and used every day to run a real business, not a demo.
 |---|---|---|
 | **[Teleprompter](projects/teleprompter.md)** | record | Your script scrolls right next to the lens, and the take lands in the card's own folder, ready to edit. |
 | **[Video Studio](projects/video-studio.md)** | edit | A phone-first video editor: fix a caption word, restyle any text, change the timing, then make the video. |
-| **[Voice Studio](projects/voice-studio.md)** | speak | A script becomes a voice-over in a stock or cloned voice; fix a wrong word by typing it, and export into the card or onto a storyboard. |
+| **[Voice Studio](projects/voice-studio.md)** | speak | A script becomes a voice-over in a stock or cloned voice; fix a wrong word by typing it, download it, and turn it into an animated video with one tap. |
 | **[Routines](projects/routines.md)** | plan | Every routine your AI team runs, as a map: change any step in plain English, or create a new routine from one sentence. |
 | **[TheStudio](projects/logo-lab.md)** | design | One Home for logos, posts, flyers, videos and storyboards, with templates and brand kits that become brand guides. |
 
