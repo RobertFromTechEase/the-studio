@@ -12,17 +12,17 @@
 ║              the creative suite that runs next to your AI team               ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
- > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   ROUTINES [LIVE]   LOGO LAB [LIVE]_
+ > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   VOICE STUDIO [LIVE]   ROUTINES [LIVE]   LOGO LAB [LIVE]_
 ```
 
-**The Studio is where the content gets made and the work gets planned.** Four programs that live inside Odoo, next
+**The Studio is where the content gets made and the work gets planned.** Five programs that live inside Odoo, next
 to your cards and your AI team: a teleprompter that records straight into the right folder, a video editor built
-for the phone, one place to see, change and create every routine the team runs, and a design studio for logos and
+for the phone, a voice-over studio that fixes a word by typing it, one place to see, change and create every routine the team runs, and a design studio for logos and
 posts.
 
 Everything here is built and used every day to run a real business, not a demo.
 
-`4 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
+`5 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
 
 ![The Studio: Teleprompter, Video Studio and Routines](assets/hero.png)
 
@@ -34,6 +34,7 @@ Everything here is built and used every day to run a real business, not a demo.
 |---|---|---|
 | **[Teleprompter](projects/teleprompter.md)** | record | Your script scrolls right next to the lens, and the take lands in the card's own folder, ready to edit. |
 | **[Video Studio](projects/video-studio.md)** | edit | A phone-first video editor: fix a caption word, restyle any text, change the timing, then make the video. |
+| **[Voice Studio](projects/voice-studio.md)** | speak | A script becomes a voice-over in a stock or cloned voice; fix a wrong word by typing it, and export into the card or onto a storyboard. |
 | **[Routines](projects/routines.md)** | plan | Every routine your AI team runs, as a map: change any step in plain English, or create a new routine from one sentence. |
 | **[TheStudio](projects/logo-lab.md)** | design | One Home for logos, posts, flyers, videos and storyboards, with templates and brand kits that become brand guides. |
 
@@ -54,6 +55,16 @@ each layer. Tall or wide. Turn your voice up or down. Every change is a version 
 make changes too, and they show up on your screen within seconds. One button makes the final video. + Open brings in any video you already have. Storyboards live here too: plan a cartoon video as scene tiles, animate the pieces yourself or ask the team, give it a voice, and make one video per sample.
 
 ![Video Studio: the editor with the live preview, Light and Dark](assets/video-studio/editor-side-by-side.png)
+
+### ▌ Voice Studio: speak
+Paste a script and pick a voice: one of dozens of stock voices, a voice you designed from a description, or your own
+voice cloned from a short sample (with the speaker's consent on file first, always). Every line gets its own take;
+redo the one that sounds wrong, fix a mispronounced word by typing the right one and the voice says just that piece
+again, trim a breath, undo, redo. Export one mp3 into the card's folder, or straight onto a storyboard in Video
+Studio as its voice track. Record or upload your own lines when you would rather say them yourself. Runs on your own
+machines; nothing leaves your network.
+
+![Voice Studio: the Edit tab](assets/voice-studio/edit-light.png)
 
 ### ▌ Routines: plan
 Every job your AI team runs on a schedule, in one gallery: its schedule, its on/off switch and how the last run

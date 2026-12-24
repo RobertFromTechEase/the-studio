@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- **Voice Studio and Voice Lab join the Studio.** A script becomes a voice-over in a stock, designed or cloned voice; fix a wrong word by typing it; trim, cut, fade, undo and redo; export into the card or onto a Video Studio storyboard. The Voice Lab clones a voice only after the speaker hears and gives plain-English consent. New page `projects/voice-studio.md` with two screenshots.
 - **An icon on every tab, suite wide.** Every row of tabs the Studio shares with Odoo (form pages, app menu rows) carries a picture in front of each name, from one map in IO Tower.
 
 - TheStudio: four new Light pictures from sample data (Sample Tech, made up): Home, Start from a template, a brand kit, and the Blank video chooser.
