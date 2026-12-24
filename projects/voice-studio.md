@@ -1,4 +1,6 @@
 > Showcase page for **Voice Studio** and the **Voice Lab**, two rooms in [The Studio](../README.md). The program itself is private.
+>
+> Both rooms live inside The Studio itself: two rows on its menu beside Videos and Storyboards, and two quick buttons on its Home under **Voice & music**. No separate app to find.
 
 ```
 ╔══════════════════════════════════════════════════════════════════════════════╗
