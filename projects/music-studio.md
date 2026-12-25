@@ -103,6 +103,8 @@ Music Studio keeps all three in one room, and adds the team:
 **▌ Generated sound and stems, honestly**
 - A generated layer has a slot for a music model: pick one you run yourself and the layer's Generate box describes
   the sound you want. Until a model is set, the slot says so in plain words; no sound is ever made up.
+- The model we run today is Stable Audio Open Small on our own machine: describe a sound in plain words and a short
+  clip lands on the lane about a minute later. Powered by Stability AI.
 - **Split into stems** takes any recording on a lane (or the reference song) and pulls it apart into drums, bass,
   vocals and the rest, each landing as its own layer with the original kept, muted, one tap away. The split runs on
   your own machine with an open-source separator; nothing is uploaded anywhere.

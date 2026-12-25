@@ -75,6 +75,7 @@ and the built-in instruments play it in the browser on the next bar. Record your
 count-in, keep the best parts, fix the pitch, add reverb. Mix with faders, pans, EQ and automation lines, master to a
 loudness target or to a reference song you love, and export WAV, MP3, stems and MIDI. Split any recording into drums,
 bass, vocals and the rest. Every song is a plain file in your own Music folder; nothing is uploaded anywhere.
+Generated sound comes from a music model on your own machine, Stable Audio Open Small. Powered by Stability AI.
 
 ![Music Studio: a song on the timeline, one layer per lane](assets/music-studio/song-light.png)
 
