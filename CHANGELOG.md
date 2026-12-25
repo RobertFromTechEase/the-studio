@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- **Music Studio joins the Studio.** A code-first music maker: ask the team for a beat or a song and every layer comes back as readable code and a grid of notes you can change; record your voice on a lane, mix with EQ, reverb and automation, master to a loudness target or a reference song, export WAV, MP3, stems and MIDI, and split any recording into stems on your own machine. New page `projects/music-studio.md`, a Home row and three phone screenshots from the team's test song.
 - **Tell the team about the video you want.** Under Voice Studio's Turn it into a video buttons, a text box takes your brief: animated or plain, tall or wide, the mood, anything else. Words-only is applied at once; the rest reaches the team with the request.
 - **Voice Studio and Voice Lab join the Studio.** A script becomes a voice-over in a stock, designed or cloned voice; fix a wrong word by typing it; trim, cut, fade, undo and redo; export into the card or onto a Video Studio storyboard. The Voice Lab clones a voice only after the speaker hears and gives plain-English consent. New page `projects/voice-studio.md` with two screenshots.
 - **An icon on every tab, suite wide.** Every row of tabs the Studio shares with Odoo (form pages, app menu rows) carries a picture in front of each name, from one map in IO Tower.

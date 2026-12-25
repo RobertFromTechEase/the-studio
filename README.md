@@ -12,17 +12,18 @@
 ║              the creative suite that runs next to your AI team               ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
- > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   VOICE STUDIO [LIVE]   ROUTINES [LIVE]   LOGO LAB [LIVE]_
+ > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   VOICE STUDIO [LIVE]   ROUTINES [LIVE]   LOGO LAB [LIVE]   MUSIC STUDIO [LIVE]_
 ```
 
-**The Studio is where the content gets made and the work gets planned.** Five programs that live inside Odoo, next
+**The Studio is where the content gets made and the work gets planned.** Six programs that live inside Odoo, next
 to your cards and your AI team: a teleprompter that records straight into the right folder, a video editor built
-for the phone, a voice-over studio that fixes a word by typing it, one place to see, change and create every routine the team runs, and a design studio for logos and
+for the phone, a voice-over studio that fixes a word by typing it, a music studio where the team writes every layer as
+notes you can change, one place to see, change and create every routine the team runs, and a design studio for logos and
 posts.
 
 Everything here is built and used every day to run a real business, not a demo.
 
-`5 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
+`6 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
 
 ![The Studio: Teleprompter, Video Studio and Routines](assets/hero.png)
 
@@ -34,6 +35,7 @@ Everything here is built and used every day to run a real business, not a demo.
 |---|---|---|
 | **[Teleprompter](projects/teleprompter.md)** | record | Your script scrolls right next to the lens, and the take lands in the card's own folder, ready to edit. |
 | **[Video Studio](projects/video-studio.md)** | edit | A phone-first video editor: fix a caption word, restyle any text, change the timing, then make the video. |
+| **[Music Studio](projects/music-studio.md)** | make | Ask the team for a beat or a song and it comes back as layers of notes you can change, in code or on a grid; record your voice over it, mix, master, export stems and MIDI. |
 | **[Voice Studio](projects/voice-studio.md)** | speak | A script becomes a voice-over in a stock or cloned voice; fix a wrong word by typing it, download it, and turn it into an animated video with one tap. |
 | **[Routines](projects/routines.md)** | plan | Every routine your AI team runs, as a map: change any step in plain English, or create a new routine from one sentence. |
 | **[TheStudio](projects/logo-lab.md)** | design | One Home for logos, posts, flyers, videos and storyboards, with templates and brand kits that become brand guides. |
@@ -66,6 +68,16 @@ machines; nothing leaves your network.
 
 ![Voice Studio: the Edit tab](assets/voice-studio/edit-light.png)
 
+### ▌ Music Studio: make
+Start a song (tempo, key, bars) and ask the team for the music in plain words. Each layer comes back as a short,
+readable line of code and, at the same time, as a grid of notes you can tap; change either and the other follows,
+and the built-in instruments play it in the browser on the next bar. Record your voice on its own lane with a
+count-in, keep the best parts, fix the pitch, add reverb. Mix with faders, pans, EQ and automation lines, master to a
+loudness target or to a reference song you love, and export WAV, MP3, stems and MIDI. Split any recording into drums,
+bass, vocals and the rest. Every song is a plain file in your own Music folder; nothing is uploaded anywhere.
+
+![Music Studio: a song on the timeline, one layer per lane](assets/music-studio/song-light.png)
+
 ### ▌ Routines: plan
 Every job your AI team runs on a schedule, in one gallery: its schedule, its on/off switch and how the last run
 went. Open one and it is a map: what starts it, what it reads, checks, does, drafts and posts, and where it hands
@@ -97,6 +109,7 @@ useful alone, and better together.**
 |---|---|
 | **Teleprompter** | A teleprompter and recorder in Odoo, opened from a card or on its own. |
 | **Teleprompter + Video Studio** | Record on the phone, edit on the phone, and the finished video goes back on the card. |
+| **Music Studio** | A music maker in Odoo where the team writes editable layers and you record, mix, master and export on your own machines. |
 | **Routines** | Every scheduled job as a map you can read, change and create in plain English. |
 | **TheStudio** | Logos and posts made inside Odoo, in your brand, downloaded in the file type you need. |
 | **The Studio + The Grid** | An always-on AI team that writes the scripts, cuts the videos, lines up the posts, and shows you every routine it runs. |
@@ -107,7 +120,7 @@ useful alone, and better together.**
 
 - **Lives where the work is.** Inside Odoo, next to the cards, the chats and the files.
 - **Phone first, desktop friendly.** Every screen works one-handed on a phone and spreads out on a big screen.
-- **Light and Dark.** Teleprompter and Routines follow your theme; the Video Studio editor is a dark studio in both, and TheStudio keeps its bright design-studio look in both.
+- **Light and Dark.** Teleprompter and Routines follow your theme; the Video Studio editor is a dark studio in both, and TheStudio and Music Studio keep their bright studio look in both.
 - **Nothing is lost.** Takes, video versions and routine changes are all kept, and any of them can be brought back.
 - **Humans stay in charge.** The team drafts; you approve. Nothing is published or sent without your yes.
 - **An icon on every tab.** Every row of tabs in the Studio and the Grid carries a picture in front of each tab name
@@ -118,9 +131,9 @@ useful alone, and better together.**
 
 ## On a phone
 
-| Teleprompter | Video Studio | Routines | Logo Lab |
-|---|---|---|---|
-| ![Teleprompter on a phone](assets/teleprompter/home-light.png) | ![Video Studio on a phone](assets/video-studio/phone-light.png) | ![Routines on a phone](assets/routines/gallery-light.png) | ![Logo Lab on a phone](assets/logo-lab/phone-light.png) |
+| Teleprompter | Video Studio | Music Studio | Routines | Logo Lab |
+|---|---|---|---|---|
+| ![Teleprompter on a phone](assets/teleprompter/home-light.png) | ![Video Studio on a phone](assets/video-studio/phone-light.png) | ![Music Studio on a phone](assets/music-studio/songs-light.png) | ![Routines on a phone](assets/routines/gallery-light.png) | ![Logo Lab on a phone](assets/logo-lab/phone-light.png) |
 
 ---
 
@@ -129,15 +142,15 @@ useful alone, and better together.**
 | Program | Visibility |
 |---|---|
 | The Studio | public (this showcase) |
-| Teleprompter, Video Studio, Routines, Logo Lab | private |
+| Teleprompter, Video Studio, Voice Studio, Music Studio, Routines, Logo Lab | private |
 
 `projects/` holds a showcase page for each program, so the whole Studio can be read in one place. The programs
 themselves, their code and their docs are private.
 
 ---
 
-<sub>Built by Robert Richardson and his AI team at TechEase, Tyler, Texas. Teleprompter, Video Studio, Routines and Logo
-Lab © TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with, endorsed by, or sponsored
+<sub>Built by Robert Richardson and his AI team at TechEase, Tyler, Texas. Teleprompter, Video Studio, Voice Studio, Music Studio,
+Routines and Logo Lab © TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with, endorsed by, or sponsored
 by Anthropic. Screenshots use sample data.</sub>
 
 ```
